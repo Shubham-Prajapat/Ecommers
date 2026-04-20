@@ -67,7 +67,7 @@ const Cartdrawer = () => {
 
                                 <h4>Total: {total} ₹</h4>
                                 <NavLink to="/checkout" onClick={closeCart}>
-                                    <button className="button btn">Checkout</button>
+                                     <button className="button btn">Checkout</button>
                                 </NavLink>
                             </div>
                         </>
