@@ -16,13 +16,20 @@ import "slick-carousel/slick/slick-theme.css";
 import CartProvider from "./Components/CartContext";
 import CartPage from './Components/Cart';
 import Account from './Components/Account';
+import Privacypolicy from './Components/Privacypolicy';
+import Refoundpolicy from './Components/Refoundpolicy';
+import Termsconditions from './Components/Termsconditions';
+import ScrollToTop from './Components/ScrollToTop';
+import Checkout from './Components/Checkoutpage';
+import Success from './Components/Successpage';
+import CartDrawer from "./Components/Cartdrawer";
 function App() {
   return (
     <CartProvider>
 
     <BrowserRouter>
       <Navbar />
-
+      <ScrollToTop/>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
@@ -31,8 +38,14 @@ function App() {
         <Route path="/product/:id" element={<Productpage />} />
         <Route path="/cart" element={<CartPage />} />
         <Route path='/account' element={<Account/>} />
+        <Route path='/privacy-policy' element={<Privacypolicy/>} />
+        <Route path='/refund-policy' element={<Refoundpolicy/>}/>
+        <Route path='/terms-condition' element={<Termsconditions/>} />
+        <Route path='/checkout' element={<Checkout/>} />
+        <Route path='success' element={<Success/>} />
       </Routes>
       <Footer />
+      <CartDrawer />
     </BrowserRouter>
     
     </CartProvider>

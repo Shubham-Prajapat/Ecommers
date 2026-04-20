@@ -39,10 +39,10 @@ const Footer = () => {
                                 <NavLink to="/privacy-policy">Privacy Policy</NavLink>
                             </li>
                             <li>
-                                <NavLink to="/refound-policy">Refound Policy</NavLink>
+                                <NavLink to="/refund-policy">Refound Policy</NavLink>
                             </li>
                             <li>
-                                <NavLink to="/term-&-condition">Terms & Conditions</NavLink>
+                                <NavLink to="/terms-condition">Terms & Conditions</NavLink>
                             </li>
                         </ul>
                     </div>
@@ -65,7 +65,7 @@ const Footer = () => {
                 </div>
                 <div className='bottom-footer'>
                     <div className='copyright'>
-                       copyright@2026 <NavLink to="/">MyWeb</NavLink>
+                       shubhweb@2026 <NavLink to="/">MyWeb</NavLink>
                     </div>
                     <div className='payment-icon'>
                         <img src={payment} alt='paymenticon' className='payment' />
